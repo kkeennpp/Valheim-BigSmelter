@@ -1,0 +1,10 @@
+{
+  "name": "BigSmelter",
+  "version_number": "1.9.0",
+  "website_url": "",
+  "description": "Adds a Big Smelter (blast furnace look) and Big Charcoal Kiln: bigger, queue 100 ore or wood, work 2x as fast, and run on Big Coal. All values configurable. Required on all clients and the server.",
+  "dependencies": [
+    "denikson-BepInExPack_Valheim-5.4.2360",
+    "ValheimModding-Jotunn-2.26.0"
+  ]
+}
