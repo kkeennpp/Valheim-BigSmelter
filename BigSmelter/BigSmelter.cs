@@ -20,7 +20,7 @@ namespace BigSmelter
     {
         public const string PluginGUID = "madtongpu.bigsmelter";
         public const string PluginName = "Big Smelter";
-        public const string PluginVersion = "1.9.0";
+        public const string PluginVersion = "1.9.1";
 
         private const string BigCoalPrefab = "BigCoal";
         private const string BigCoalName = "Big Coal"; // must differ from vanilla coal's name, or the game treats them as the same item

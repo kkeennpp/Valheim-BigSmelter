@@ -1,15 +1,15 @@
-﻿<Project Sdk="Microsoft.NET.Sdk">
+<Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
     <TargetFramework>net472</TargetFramework>
     <AssemblyName>BigSmelter</AssemblyName>
     <RootNamespace>BigSmelter</RootNamespace>
     <LangVersion>latest</LangVersion>
-    <Version>1.4.0</Version>
+    <Version>1.9.1</Version>
 
     <!-- Edit these two paths to match your machine. -->
     <ValheimDir>D:\Program Files (x86)\Steam Games\SteamApps\common\Valheim</ValheimDir>
-    <ProfileDir>$(APPDATA)\r2modmanPlus-local\Valheim\profiles\CurrentMods_me</ProfileDir>
+    <ProfileDir>$(APPDATA)\r2modmanPlus-local\Valheim\profiles\CurrentMods</ProfileDir>
 
     <ManagedDir>$(ValheimDir)\valheim_Data\Managed</ManagedDir>
   </PropertyGroup>
