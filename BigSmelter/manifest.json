@@ -1,8 +1,8 @@
 {
   "name": "BigSmelter",
-  "version_number": "1.9.1",
+  "version_number": "1.10.2",
   "website_url": "https://github.com/kkeennpp/Valheim-BigSmelter",
-  "description": "Late-game Big Smelter and Big Charcoal Kiln: hold 100 ore or wood, work 2x as fast, and run on new Big Coal. Grausten look, brighter fire. All configurable. Needed by everyone, server included.",
+  "description": "Late-game Big Smelter and Big Kiln: 100-item queues, 2x speed, Big Coal fuel, Shift to add everything at once, and bars that drop as full stacks. Grausten look. Needed by everyone, server included.",
   "dependencies": [
     "denikson-BepInExPack_Valheim-5.4.2360",
     "ValheimModding-Jotunn-2.30.3"

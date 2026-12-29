@@ -5,7 +5,7 @@
     <AssemblyName>BigSmelter</AssemblyName>
     <RootNamespace>BigSmelter</RootNamespace>
     <LangVersion>latest</LangVersion>
-    <Version>1.9.1</Version>
+    <Version>1.10.2</Version>
 
     <!-- Edit these two paths to match your machine. -->
     <ValheimDir>D:\Program Files (x86)\Steam Games\SteamApps\common\Valheim</ValheimDir>
@@ -49,6 +49,10 @@
     </Reference>
     <Reference Include="UnityEngine.PhysicsModule">
       <HintPath>$(ManagedDir)\UnityEngine.PhysicsModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.InputLegacyModule">
+      <HintPath>$(ManagedDir)\UnityEngine.InputLegacyModule.dll</HintPath>
       <Private>false</Private>
     </Reference>
     <Reference Include="UnityEngine.ParticleSystemModule">
